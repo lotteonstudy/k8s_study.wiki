@@ -1,4 +1,4 @@
-## Welcome to the k8s_study wiki!
+## Welcome
 
 https://github.com/dybooksIT/kubernetes-book
 
