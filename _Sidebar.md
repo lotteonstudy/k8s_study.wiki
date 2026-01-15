@@ -5,3 +5,5 @@
 [7장, 서비스](https://github.com/lotteonstudy/k8s_study/wiki/7%EC%9E%A5.-%EC%84%9C%EB%B9%84%EC%8A%A4)
 
 [10장. 컨피그맵](https://github.com/lotteonstudy/k8s_study/wiki/10%EC%9E%A5.-%EC%BB%A8%ED%94%BC%EA%B7%B8%EB%A7%B5)
+
+[14장. 데이터 저장] (https://github.com/lotteonstudy/k8s_study/wiki/14%EC%9E%A5.-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A0%80%EC%9E%A5-(Data-Storage))
